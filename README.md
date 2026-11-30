@@ -1,22 +1,26 @@
 # Ankit Gabani
 
-**Full-stack software engineer · SaaS, APIs & integrations**
+**AI & automation developer · Local LLMs, document retrieval, and workflow tools**
 
-I build business software at [Arkaay Infotech](https://arkaayinfotech.com/) in Surat, India. I take products from database design and APIs through the web interface and deployment. I’m particularly interested in making messy everyday workflows easier to run and debug.
+I build AI and business software at [Arkaay Infotech](https://arkaayinfotech.com/) in Surat, India. I'm interested in making AI useful in real workflows: show the source, say when the evidence is missing, and make it easy to test what changed.
 
-## Selected product work
+## Featured AI project
 
-| Product | What it does |
+**[Grounded Docs Lab](https://github.com/Asgabani/grounded-docs-lab)** is a reproducible local document Q&A demo. Start with ranked evidence in Python and SQLite, then optionally add a local Ollama model. The project checks citations against the retrieved passages and measures retrieval separately from answer generation. The included English, Gujarati, and Japanese examples use synthetic documents.
+
+## Products and automation
+
+| Product | Workflow |
 | --- | --- |
-| [GoLead](https://go-lead.in/) | Gives sales teams one place to capture leads, track follow-ups, and manage their pipeline. |
-| [Gloxi](https://gloxi.in/features/) | Brings salon appointments, staff workflows, billing, and reporting into one system. |
-| [GoAccount](https://goaccount.in/) | Helps businesses manage GST invoicing, inventory, and financial reporting. |
+| [GoLead](https://go-lead.in/) | Lead capture, follow-up, and sales pipeline management. |
+| [Gloxi](https://gloxi.in/features/) | Salon appointments, staff workflows, billing, and reporting. |
+| GoAccount | GST invoicing, inventory, and financial reporting. |
 
-## Open-source contributions
+## Open-source engineering
 
-- [LibreDB Studio #1050](https://github.com/libredb/libredb-studio/pull/1050) · Merged fix: SQLite and LibreDB now report an unreadable database size as unavailable rather than silently showing 0 bytes.
-- [LibreDB Studio #2800](https://github.com/libredb/libredb-studio/pull/2800) · Proposed a fix and regression test for live query results going missing across server routes.
+- [LibreDB Studio #1050](https://github.com/libredb/libredb-studio/pull/1050) · Merged fix: report an unreadable SQLite or LibreDB database size as unavailable rather than 0 bytes.
+- [LibreDB Studio #2800](https://github.com/libredb/libredb-studio/pull/2800) · Fix and regression test for live query results going missing across server routes.
 
-**Tools I work with:** PHP/Laravel, TypeScript, React, Node.js, Python, and SQL.
+**Tools I work with:** Python, SQLite/SQL, TypeScript, React, Node.js, PHP/Laravel.
 
 [Arkaay Infotech](https://arkaayinfotech.com/) · [LinkedIn](https://www.linkedin.com/in/asgabani/)
